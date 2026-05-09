@@ -1,5 +1,10 @@
 <!--- Professional Markdown --->
 I like making games
+
+My links:
+- itch.io: https://atomic-potato-games.itch.io/
+- art portfolio: https://www.pixilart.com/atomic-potato/albums/portfolio-416136
+
 <!--- Casual Markdown --->
 <div align="center">
   <!-- <img src="https://github.com/Atomic-Potato/Atomic-Potato/assets/55362397/6fa08c79-6ac3-4b4f-86c3-93de4528cd82" width=100 -->

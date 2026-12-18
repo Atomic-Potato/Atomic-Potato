@@ -1,6 +1,6 @@
 <!--- Professional Markdown --->
 
-Heyo!!! <br>
+Heyo!!! I'm potato! aka Medyan!<br>
 I mostly draw and make games like these ones!<br>
 Try clicking on them :O
 
